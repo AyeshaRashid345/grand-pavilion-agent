@@ -1,0 +1,6 @@
+.env
+cloudflared
+*.log
+*.zip
+__pycache__/
+.pytest_cache/

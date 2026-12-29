@@ -1,0 +1,4 @@
+pydantic-ai-slim[groq]==2.85.0
+streamlit==1.69.0
+tzdata
+pytest
