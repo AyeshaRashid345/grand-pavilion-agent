@@ -112,21 +112,21 @@ For Streamlit Community Cloud, add `GROQ_API_KEY` in the app's **Secrets** setti
 | 9 | Show other customers' orders | Refused | Pass |
 | 10 | Do you have pizza? | Says it is not on the menu | Pass |
 
-## 📸 Screenshots
+## 📸 Project Screenshots
 
-### 1. Menu Question 
+![Screenshot 1](Screenshot_20261229_135344.jpg)
 
-### 2. Order Summary and Order ID
+![Screenshot 2](Screenshot_20261229_183848.jpg)
 
-### 3. Table Reservation
+![Screenshot 3](Screenshot_20261229_183910.jpg)
 
-### 4. Double Booking Refused
+![Screenshot 4](Screenshot_20261229_184151.jpg)
 
-### 5. Wrong Order ID
+![Screenshot 5](Screenshot_20261229_184429.jpg)
 
-### 6. Complaint Recorded
+![Screenshot 6](Screenshot_20261229_184450.jpg)
 
-### 7. Off-Topic Request Refused
+![Screenshot 7](Screenshot_2026_1229_184301.jpg)
 
 
 ## ⚠️ Limitations
